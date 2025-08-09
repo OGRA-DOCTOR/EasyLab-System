@@ -1,0 +1,31 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWPF>true</UseWPF>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\EasyLab.Core\EasyLab.Core.csproj" />
+    <ProjectReference Include="..\EasyLab.Data\EasyLab.Data.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- EF Core SQLite provider for local DB -->
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Sqlite" Version="9.0.8" />
+    <!-- Dotmim.Sync client for SQLite and web transport -->
+    <PackageReference Include="Dotmim.Sync.Sqlite" Version="0.9.6" />
+    <PackageReference Include="Dotmim.Sync.Web.Client" Version="0.9.6" />
+    <!-- MVVM toolkit -->
+    <PackageReference Include="CommunityToolkit.Mvvm" Version="8.3.2" />
+    <!-- Refit for API consumption -->
+    <PackageReference Include="Refit" Version="8.0.0" />
+    <PackageReference Include="Refit.HttpClientFactory" Version="8.0.0" />
+    <!-- Configuration for reading settings -->
+    <PackageReference Include="Microsoft.Extensions.Configuration.Json" Version="9.0.0" />
+  </ItemGroup>
+
+</Project>
